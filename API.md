@@ -1,6 +1,6 @@
-# Routes
+# Routes (By priority)
 
-## Recipes /recipe
+## Ingredients /ingredient
 GET  
 PUT  
 POST  
@@ -12,13 +12,7 @@ PUT
 POST  
 DELETE 
 
-## Ingredients /ingredient
-GET  
-PUT  
-POST  
-DELETE  
-
-## Allergens /allergens
+## Recipes /recipe
 GET  
 PUT  
 POST  
@@ -28,3 +22,9 @@ DELETE
 
 ## Profile /user
 GET -> Return JSON with recipes codes  
+
+## Allergens /allergens
+GET  
+PUT  
+POST  
+DELETE  
