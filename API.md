@@ -28,3 +28,9 @@ GET
 PUT  
 POST  
 DELETE  
+
+## User_allergens /user_allergens
+GET  
+PUT  
+POST  
+DELETE  
